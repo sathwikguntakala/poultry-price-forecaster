@@ -1,0 +1,8 @@
+numpy
+pandas>=2.2
+xgboost>=2.0
+scikit-learn
+torch>=2.2
+fastapi
+uvicorn
+firebase-admin>=6.5
