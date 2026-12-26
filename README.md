@@ -2,8 +2,6 @@
 
 Forecasts daily poultry prices in Andhra Pradesh and Telangana 1, 3, 7 and 14 days ahead, with walk-forward testing, automatic retraining and drift alerts.
 
-**Made by me, Sathwik Guntakala.**
-
 ![The model has a lower average error than the naive forecast at every horizon, and its 7-day forecasts follow the Vijayawada price with some lag at turning points](results/test.png)
 
 ## Results
@@ -75,6 +73,10 @@ Tests: `pip install -r requirements-dev.txt`, then `pytest`.
 - The six markets often move together, so they are not six independent tests. The intervals account for this by resampling whole blocks of dates.
 - The model can't foresee shocks such as disease outbreaks or lockdowns.
 - These results are for eggs. They don't show how well chicken prices can be predicted.
+
+## Author
+
+Made by **Sathwik Guntakala**. [GitHub](https://github.com/sathwikguntakala) · [LinkedIn](https://www.linkedin.com/in/sathwik-guntakala-226213411) · [Portfolio](https://sathwik-guntakala.netlify.app/)
 
 ## Credits
 
